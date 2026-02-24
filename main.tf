@@ -99,7 +99,7 @@ resource "aws_instance" "test_instance" {
     ### auto-assign public IP is enabled. Without enabling map_public_ip_on_launch or 
     #### associate_public_ip_address, the instance will not receive a public IP even 
     #### if IGW route exists.
-    user_data = file("userdata.sh")
+    ### user_data = file("userdata.sh")
 
     tags = {
       Name = "test_instance"
